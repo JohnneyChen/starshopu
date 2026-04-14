@@ -1,0 +1,78 @@
+[
+  {
+    "userId": "u_cust",
+    "date": "2026-04-01",
+    "skipped": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-02",
+    "skipped": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-03",
+    "starType": "small",
+    "consumed": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-04",
+    "starType": "small",
+    "consumed": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-05",
+    "starType": "small",
+    "consumed": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-06",
+    "starType": "small",
+    "consumed": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-07",
+    "starType": "small",
+    "consumed": false
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-08",
+    "starType": "big",
+    "consumed": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-09",
+    "starType": "big",
+    "consumed": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-10",
+    "starType": "big",
+    "consumed": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-11",
+    "starType": "big",
+    "consumed": true
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-12",
+    "starType": "big",
+    "consumed": false
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-13",
+    "starType": "big",
+    "consumed": false
+  }
+]

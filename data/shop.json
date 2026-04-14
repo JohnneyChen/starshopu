@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cuddle_ext_15",
+    "name": "15 min cuddle extension",
+    "icon": "🎫",
+    "stock": 97,
+    "prices": [
+      {
+        "small": 3
+      },
+      {
+        "big": 2
+      }
+    ]
+  },
+  {
+    "id": "pluck_pass",
+    "name": "Pluck pass",
+    "icon": "🎫",
+    "stock": 99,
+    "prices": [
+      {
+        "big": 14
+      }
+    ]
+  },
+  {
+    "id": "facemask_pass",
+    "name": "Facemask pass",
+    "icon": "🎫",
+    "stock": 99,
+    "prices": [
+      {
+        "big": 5
+      }
+    ]
+  },
+  {
+    "id": "makeup_pass",
+    "name": "Makeup pass",
+    "icon": "🎫",
+    "stock": 99,
+    "prices": [
+      {
+        "special": 8
+      }
+    ]
+  },
+  {
+    "id": "wash_dish_pass",
+    "name": "Wash dish pass",
+    "icon": "🎫",
+    "stock": 99,
+    "prices": [
+      {
+        "small": 2
+      }
+    ]
+  },
+  {
+    "id": "japanese_hamburger",
+    "name": "Japanese Hamburger",
+    "icon": "🎫",
+    "stock": 99,
+    "prices": [
+      {
+        "big": 3
+      }
+    ]
+  },
+  {
+    "id": "tickle_offense",
+    "name": "5 second tickle pass (no offense)",
+    "icon": "🎫",
+    "stock": 99,
+    "prices": [
+      {
+        "small": 2
+      }
+    ]
+  },
+  {
+    "id": "tickle_defense",
+    "name": "2 second tickle pass (no defense)",
+    "icon": "🎫",
+    "stock": 99,
+    "prices": [
+      {
+        "big": 1
+      }
+    ]
+  }
+]

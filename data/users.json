@@ -1,0 +1,20 @@
+[
+  {
+    "id": "u_admin",
+    "username": "admin",
+    "password": "admin",
+    "role": "admin",
+    "smallStars": 99,
+    "bigStars": 99,
+    "specialStars": 99
+  },
+  {
+    "id": "u_cust",
+    "username": "customer",
+    "password": "customer",
+    "role": "customer",
+    "smallStars": 1,
+    "bigStars": 2,
+    "specialStars": 0
+  }
+]
