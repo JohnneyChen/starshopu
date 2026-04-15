@@ -35,7 +35,7 @@ export default function LoginPage() {
       <div className="w-full max-w-sm rounded-2xl border border-apricot/50 bg-white/80 p-8 shadow-block pixel-border backdrop-blur">
         <h1 className="text-center text-2xl font-bold text-ink">Star Shopu</h1>
         <p className="mt-1 text-center text-sm text-ink/60">
-          Admins &amp; customers welcome
+          Hey pookie!!!!
         </p>
         <form onSubmit={onSubmit} className="mt-6 space-y-4">
           <div>
@@ -75,10 +75,6 @@ export default function LoginPage() {
           </button>
         </form>
         <p className="mt-4 text-center text-xs text-ink/45">
-          Try <code className="rounded bg-peach px-1">customer</code> /{" "}
-          <code className="rounded bg-peach px-1">customer</code> or{" "}
-          <code className="rounded bg-peach px-1">admin</code> /{" "}
-          <code className="rounded bg-peach px-1">admin</code>
         </p>
       </div>
     </div>

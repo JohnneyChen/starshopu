@@ -164,13 +164,13 @@ export default function CalendarPage() {
           >
             Next →
           </button>
-          <button
+          {/* <button
             type="button"
             onClick={runCron}
             className="rounded-full bg-apricot px-3 py-1 text-xs font-semibold text-ink shadow-block-sm"
           >
             Run daily star (test)
-          </button>
+          </button> */}
         </div>
       </div>
       {msg && (

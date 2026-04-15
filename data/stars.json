@@ -74,5 +74,17 @@
     "date": "2026-04-13",
     "starType": "big",
     "consumed": false
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-14",
+    "starType": "big",
+    "consumed": false
+  },
+  {
+    "userId": "u_cust",
+    "date": "2026-04-15",
+    "starType": "special",
+    "consumed": false
   }
 ]

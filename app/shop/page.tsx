@@ -16,9 +16,9 @@ type Item = {
 
 function fmtPrice(p: PriceOption) {
   const parts: string[] = [];
-  if (p.small) parts.push(`${p.small} small (${STAR_CHAR.small})`);
-  if (p.big) parts.push(`${p.big} big (${STAR_CHAR.big})`);
-  if (p.special) parts.push(`${p.special} super (${STAR_CHAR.special})`);
+  if (p.small) parts.push(`${p.small} small ${STAR_CHAR.small}`);
+  if (p.big) parts.push(`${p.big} big ${STAR_CHAR.big}`);
+  if (p.special) parts.push(`${p.special} super ${STAR_CHAR.special}`);
   return parts.join(" + ");
 }
 
