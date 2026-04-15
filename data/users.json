@@ -1,8 +1,8 @@
 [
   {
     "id": "u_admin",
-    "username": "admin",
-    "password": "admin",
+    "username": "johnney",
+    "password": "johnney",
     "role": "admin",
     "smallStars": 99,
     "bigStars": 99,
@@ -10,8 +10,8 @@
   },
   {
     "id": "u_cust",
-    "username": "customer",
-    "password": "customer",
+    "username": "pookie",
+    "password": "pookie",
     "role": "customer",
     "smallStars": 1,
     "bigStars": 2,
