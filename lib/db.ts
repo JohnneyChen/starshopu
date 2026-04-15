@@ -22,7 +22,7 @@ const KV_KEYS = {
   stars: "star-shopu:stars",
 } as const;
 
-function useKv(): boolean {
+function shouldUseKv(): boolean {
   return Boolean(
     process.env.KV_REST_API_URL && process.env.KV_REST_API_TOKEN
   );
@@ -150,7 +150,7 @@ const SEED_SHOP: ShopItem[] = [
 ];
 
 export async function getUsers(): Promise<User[]> {
-  if (!useKv()) {
+  if (!shouldUseKv()) {
     return readJsonFile<User[]>("users.json", SEED_USERS);
   }
   const data = await kvGet<User[]>(KV_KEYS.users);
@@ -162,7 +162,7 @@ export async function getUsers(): Promise<User[]> {
 }
 
 export async function saveUsers(users: User[]): Promise<void> {
-  if (!useKv()) {
+  if (!shouldUseKv()) {
     writeJsonFile("users.json", users);
     return;
   }
@@ -171,7 +171,7 @@ export async function saveUsers(users: User[]): Promise<void> {
 
 export async function getShop(): Promise<ShopItem[]> {
   let items: ShopItem[];
-  if (!useKv()) {
+  if (!shouldUseKv()) {
     items = readJsonFile<ShopItem[]>("shop.json", SEED_SHOP);
   } else {
     const stored = await kvGet<ShopItem[]>(KV_KEYS.shop);
@@ -187,7 +187,7 @@ export async function getShop(): Promise<ShopItem[]> {
 }
 
 export async function saveShop(items: ShopItem[]): Promise<void> {
-  if (!useKv()) {
+  if (!shouldUseKv()) {
     writeJsonFile("shop.json", items);
     return;
   }
@@ -195,14 +195,14 @@ export async function saveShop(items: ShopItem[]): Promise<void> {
 }
 
 export async function getInventory(): Promise<InventoryRow[]> {
-  if (!useKv()) {
+  if (!shouldUseKv()) {
     return readJsonFile<InventoryRow[]>("inventory.json", []);
   }
   return (await kvGet<InventoryRow[]>(KV_KEYS.inventory)) ?? [];
 }
 
 export async function saveInventory(rows: InventoryRow[]): Promise<void> {
-  if (!useKv()) {
+  if (!shouldUseKv()) {
     writeJsonFile("inventory.json", rows);
     return;
   }
@@ -210,14 +210,14 @@ export async function saveInventory(rows: InventoryRow[]): Promise<void> {
 }
 
 export async function readCalendarEntries(): Promise<CalendarEntry[]> {
-  if (!useKv()) {
+  if (!shouldUseKv()) {
     return readJsonFile<CalendarEntry[]>("stars.json", []);
   }
   return (await kvGet<CalendarEntry[]>(KV_KEYS.stars)) ?? [];
 }
 
 export async function saveCalendar(entries: CalendarEntry[]): Promise<void> {
-  if (!useKv()) {
+  if (!shouldUseKv()) {
     writeJsonFile("stars.json", entries);
     return;
   }
